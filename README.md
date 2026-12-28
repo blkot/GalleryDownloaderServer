@@ -1,5 +1,7 @@
 ## Gallery Downloader Server
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
 A FastAPI-based service that queues gallery-dl jobs and tracks their status via a Redis-backed worker. Jobs are deduplicated by URL and can be organized under a user-supplied post title folder. Downloaded files are placed under `storage_root/<post_title>/<domain>/<resource-id>/…`.
 
 ### References
@@ -126,4 +128,4 @@ See `docs/project-design.md` for the system overview and `docs/media-management.
 
 ### License
 
-This project is released under the [MIT License](LICENSE). It builds on open-source components such as gallery-dl (MIT) and RQ (BSD).
+This project is released under the [MITNC-1.1 License](LICENSE). It builds on open-source components such as gallery-dl (MIT) and RQ (BSD).

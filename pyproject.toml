@@ -1,4 +1,6 @@
 [project]
+license = "LicenseRef-MITNC-1.1"
+license-files = ["LICENSE"]
 name = "gallerydownloaderserver"
 version = "0.1.0"
 description = "Add your description here"
